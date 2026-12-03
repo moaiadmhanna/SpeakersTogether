@@ -1,4 +1,36 @@
+# Build output
 bin/
 obj/
-*.user
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+artifacts/
+
+# Visual Studio / Rider / VS Code
 .vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.rsuser
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Test results and logs
+TestResults/
+*.log
+*.binlog
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
